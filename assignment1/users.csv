@@ -1,0 +1,12 @@
+name,email
+Asha Verma,asha.verma@example.com
+Ravi Kumar,ravi.kumar@example.com
+Meera Nair,meera.nair@example.com
+Kiran Reddy,kiran.reddy@example.com
+Divya Sharma,divya.sharma@example.com
+Arjun Patel,arjun.patel@example.com
+Sneha Iyer,sneha.iyer@example.com
+Vikram Singh,vikram.singh@example.com
+Duplicate Asha,asha.verma@example.com
+Broken Row,not-an-email
+,missing.name@example.com
